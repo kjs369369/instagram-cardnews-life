@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "series": "오늘의 작은 습관",
+    "channel": "@everyday.guide_kr",
+    "totalPages": 10
+  },
+  "cards": [
+    {
+      "page": 1,
+      "type": "cover",
+      "badge": "오늘의 작은 습관",
+      "title": "월 10만 원\n더 모으는 법",
+      "subtitle": "지출은 그대로, 돈은 늘어나는 7가지 작은 습관",
+      "highlight": "지금 시작"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "number": "01",
+      "title": "통장 쪼개기",
+      "subtitle": "급여일 자동이체",
+      "body": "월급의 20%를 다른 통장으로 자동이체하세요. '남으면 저축'은 절대 남지 않습니다. 먼저 떼어두세요."
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "number": "02",
+      "title": "구독 청소의 날",
+      "subtitle": "매월 1일",
+      "body": "OTT, 멤버십, 클라우드. 3개월 안 쓴 건 과감히 해지. 평균 2~3만 원이 매달 새어나갑니다."
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "number": "03",
+      "title": "장보기는 일주일치",
+      "subtitle": "냉장고 비우는 날",
+      "body": "수요일을 '냉장고 비우는 날'로. 식재료 낭비가 줄고 외식이 줄어 자연스럽게 월 5만 원 절약됩니다."
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "number": "04",
+      "title": "현금 챌린지",
+      "subtitle": "주말은 현금만",
+      "body": "토·일은 카드 대신 현금 5만 원만. 손에 잡히는 돈은 안 쓰게 됩니다. 행동경제학의 검증된 효과예요."
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "number": "05",
+      "title": "잔돈 저금",
+      "subtitle": "1,000원의 힘",
+      "body": "토스·카카오뱅크의 '잔돈 모으기' 기능. 결제할 때마다 1,000원 단위로 자동 저축. 1년이면 30만 원."
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "number": "06",
+      "title": "커피값 다시 보기",
+      "subtitle": "주 3회의 진실",
+      "body": "5,000원 × 주 3회 × 4주 = 6만 원. 텀블러로 회사 커피만 마셔도 매달 외식 한 끼가 늘어납니다."
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "number": "07",
+      "title": "기록의 마법",
+      "subtitle": "가계부 앱 30초",
+      "body": "쓸 때마다 30초만 기록. 한 달 뒤 보면 '왜 이걸 샀지?' 항목이 줄줄이. 인식이 곧 절약입니다."
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "number": "08",
+      "title": "이번 달 시작 미션",
+      "subtitle": "딱 4가지만",
+      "body": "✓ 자동이체 한 줄 설정\n✓ 구독 1개 해지\n✓ 가계부 앱 깔기\n✓ 주말 현금 챌린지"
+    },
+    {
+      "page": 10,
+      "type": "cta",
+      "title": "더 많은 생활 팁",
+      "subtitle": "매일 한 줄, 인생이 바뀌어요",
+      "homepage": "everyday-guide.kr",
+      "email": "hello@everyday-guide.kr",
+      "book": "다음 시리즈: 《퇴근 후 30분 루틴》"
+    }
+  ]
+}

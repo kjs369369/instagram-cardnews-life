@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "series": "사장님 노트",
+    "channel": "@everyday.guide_kr",
+    "totalPages": 10
+  },
+  "cards": [
+    {
+      "page": 1,
+      "type": "cover",
+      "badge": "사장님 노트",
+      "title": "단골이 늘어나는\nSNS 운영법",
+      "subtitle": "작은 가게가 꼭 알아야 할 7가지 비법",
+      "highlight": "혼자서도 OK"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "number": "01",
+      "title": "왜 SNS인가",
+      "subtitle": "전단지의 시대는 끝",
+      "body": "동네 손님의 80%가 인스타로 가게를 찾습니다. 검색 결과 첫 화면에 없으면 존재하지 않는 가게예요."
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "number": "02",
+      "title": "프로필이 첫인상",
+      "subtitle": "3초 안에 결정",
+      "body": "위치, 영업시간, 시그니처 메뉴 한 줄. 이 3가지만 명확해도 발길이 달라집니다."
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "number": "03",
+      "title": "음식보다 사람",
+      "subtitle": "사장님 얼굴이 답",
+      "body": "메뉴 사진 9장보다 사장님 일하는 모습 1장. 사람은 사람을 따라옵니다. 부끄러워 마세요."
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "number": "04",
+      "title": "리뷰 요청법",
+      "subtitle": "타이밍이 전부",
+      "body": "계산할 때가 아니라 '맛있게 드셨나요?' 묻는 그 순간. QR코드 명함 한 장이면 5배 늘어납니다."
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "number": "05",
+      "title": "스토리는 매일",
+      "subtitle": "24시간의 마법",
+      "body": "오늘의 재료, 준비 과정, 마감 인사. 부담 없는 3장으로 '살아있는 가게' 인상을 만드세요."
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "number": "06",
+      "title": "할인보다 스토리",
+      "subtitle": "이유가 있는 가격",
+      "body": "'30% 할인'보다 '오늘 처음 들어온 제주 갈치, 50인분만'. 한정성과 이야기가 지갑을 엽니다."
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "number": "07",
+      "title": "댓글에 답하기",
+      "subtitle": "1분이면 충분",
+      "body": "악플 포함 모든 댓글에 답하세요. 응답률 100%인 가게는 알고리즘이 먼저 알아봅니다."
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "number": "08",
+      "title": "이번 주 할 일",
+      "subtitle": "오늘부터 시작",
+      "body": "✓ 프로필 3줄로 정리\n✓ 사장님 사진 1장 올리기\n✓ 단골에게 리뷰 요청\n✓ 스토리 매일 3장"
+    },
+    {
+      "page": 10,
+      "type": "cta",
+      "title": "더 많은 사장님 노하우",
+      "subtitle": "매주 새로운 팁이 도착",
+      "homepage": "everyday-guide.kr",
+      "email": "hello@everyday-guide.kr",
+      "book": "다음 시리즈: 《배달 앱 100% 활용법》"
+    }
+  ]
+}

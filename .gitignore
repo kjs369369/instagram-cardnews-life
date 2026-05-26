@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+.env
+
+# Vercel
+.vercel
+
+# Claude Code 로컬 설정 (개인별)
+.claude/

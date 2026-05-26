@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "series": "농부의 하루",
+    "channel": "@everyday.guide_kr",
+    "totalPages": 10
+  },
+  "cards": [
+    {
+      "page": 1,
+      "type": "cover",
+      "badge": "농부의 하루",
+      "title": "스마트폰으로\n직거래 시작하기",
+      "subtitle": "내가 키운 농산물, 제값 받고 파는 7가지 방법",
+      "highlight": "초보 OK"
+    },
+    {
+      "page": 2,
+      "type": "content",
+      "number": "01",
+      "title": "왜 직거래인가",
+      "subtitle": "유통 마진 0%",
+      "body": "도매상 거치면 농가에 5,000원, 소비자는 15,000원. 직거래는 그 차액을 농부와 소비자가 나눠 갖는 구조입니다."
+    },
+    {
+      "page": 3,
+      "type": "content",
+      "number": "02",
+      "title": "첫 단골은 가족부터",
+      "subtitle": "신뢰의 출발점",
+      "body": "친척·동창·이웃 50명 단톡방이면 충분합니다. 진심 어린 소량 판매가 입소문의 시작이에요."
+    },
+    {
+      "page": 4,
+      "type": "content",
+      "number": "03",
+      "title": "인스타 한 장이 답",
+      "subtitle": "사진 한 장의 힘",
+      "body": "아침 햇살에 찍은 흙 묻은 작물 사진. 광고보다 강력합니다. 매일 1장씩만 올려보세요."
+    },
+    {
+      "page": 5,
+      "type": "content",
+      "number": "04",
+      "title": "가격은 정직하게",
+      "subtitle": "원가 + 노동 + α",
+      "body": "마트보다 1.2배까지는 합리적입니다. '왜 이 가격인지' 한 줄만 적어주면 거부감이 사라져요."
+    },
+    {
+      "page": 6,
+      "type": "content",
+      "number": "05",
+      "title": "배송은 작게 시작",
+      "subtitle": "택배 vs 직접 배달",
+      "body": "5kg 미만은 우체국 택배가 가장 쌉니다. 같은 동네는 직접 배달로 단골을 만들 수 있어요."
+    },
+    {
+      "page": 7,
+      "type": "content",
+      "number": "06",
+      "title": "후기가 곧 광고",
+      "subtitle": "리뷰 요청하는 법",
+      "body": "받은 사진을 보내달라 부탁하세요. 손글씨 쪽지 한 장이면 응답률이 3배 올라갑니다."
+    },
+    {
+      "page": 8,
+      "type": "content",
+      "number": "07",
+      "title": "꾸준함이 곧 브랜드",
+      "subtitle": "1년이면 변합니다",
+      "body": "주 3회, 같은 시간 게시. 비 오는 날도 빠지지 마세요. 알고리즘이 아니라 사람이 기억합니다."
+    },
+    {
+      "page": 9,
+      "type": "content",
+      "number": "08",
+      "title": "오늘 바로 할 일",
+      "subtitle": "5분이면 시작",
+      "body": "✓ 인스타 계정 만들기\n✓ 작물 사진 3장 찍기\n✓ 가족 단톡방에 알리기\n✓ 첫 주문 받기"
+    },
+    {
+      "page": 10,
+      "type": "cta",
+      "title": "더 많은 농부 이야기",
+      "subtitle": "매일 새로운 팁을 만나요",
+      "homepage": "everyday-guide.kr",
+      "email": "hello@everyday-guide.kr",
+      "book": "다음 시리즈: 《계절별 작물 캘린더》"
+    }
+  ]
+}

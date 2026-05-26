@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>일상의 가이드 — 인스타 카드뉴스 시리즈</title>
+<meta name="description" content="농업·소상공인·일상을 위한 인스타그램 카드뉴스 3개 시리즈, 총 30장. Playwright + HTML 템플릿으로 자동 생성됩니다.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="일상의 가이드">
+<meta property="og:title" content="일상의 가이드 — 인스타 카드뉴스 시리즈">
+<meta property="og:description" content="농업·소상공인·일상을 위한 인스타그램 카드뉴스 3개 시리즈, 총 30장. 디자인은 그대로, 콘텐츠만 갈아끼우는 자동 생성 파이프라인.">
+<meta property="og:url" content="https://instagram-cardnews-life.vercel.app/">
+<meta property="og:image" content="https://instagram-cardnews-life.vercel.app/output/farming/card-01.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1350">
+<meta property="og:locale" content="ko_KR">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="일상의 가이드 — 인스타 카드뉴스 시리즈">
+<meta name="twitter:description" content="농업·소상공인·일상을 위한 인스타그램 카드뉴스 3개 시리즈, 총 30장.">
+<meta name="twitter:image" content="https://instagram-cardnews-life.vercel.app/output/farming/card-01.png">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<style>
+  :root {
+    --navy: #1a2332;
+    --gold: #d4af37;
+    --ivory: #f5f1e8;
+    --text-mute: #5a6478;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, sans-serif;
+    background: var(--ivory);
+    color: var(--navy);
+    line-height: 1.5;
+  }
+  header {
+    background:
+      radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.18) 0%, transparent 45%),
+      linear-gradient(135deg, #1a2332 0%, #0f1620 100%);
+    color: var(--ivory);
+    padding: 80px 24px 60px;
+    text-align: center;
+  }
+  header .badge {
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+  header h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+  header h1 em {
+    color: var(--gold);
+    font-style: normal;
+  }
+  header p {
+    font-size: clamp(15px, 2vw, 19px);
+    color: rgba(245, 241, 232, 0.8);
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  header .meta {
+    margin-top: 32px;
+    font-size: 14px;
+    color: var(--gold);
+    letter-spacing: 1px;
+  }
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+  .series {
+    margin-bottom: 80px;
+  }
+  .series-head {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 3px solid var(--navy);
+  }
+  .series-head .num {
+    font-size: 36px;
+    font-weight: 900;
+    color: var(--gold);
+    letter-spacing: -2px;
+  }
+  .series-head h2 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+  }
+  .series-head .tag {
+    margin-left: auto;
+    font-size: 13px;
+    color: var(--text-mute);
+    font-weight: 600;
+  }
+  .series-desc {
+    font-size: 16px;
+    color: var(--text-mute);
+    margin-bottom: 28px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    aspect-ratio: 4 / 5;
+    background: #fff;
+    border: 1px solid rgba(26, 35, 50, 0.08);
+    overflow: hidden;
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(26, 35, 50, 0.15);
+  }
+  .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .card .page-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(26, 35, 50, 0.85);
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 8px;
+    letter-spacing: 1px;
+  }
+  footer {
+    background: var(--navy);
+    color: rgba(245, 241, 232, 0.65);
+    padding: 40px 24px;
+    text-align: center;
+    font-size: 14px;
+  }
+  footer a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<header>
+  <span class="badge">CARD NEWS GALLERY</span>
+  <h1>일상의 <em>가이드</em></h1>
+  <p>농업·소상공인·일상을 위한 인스타그램 카드뉴스 3개 시리즈, 총 30장.<br>
+     디자인은 그대로, 콘텐츠만 갈아끼우는 자동 생성 파이프라인.</p>
+  <div class="meta">@everyday.guide_kr · Playwright + HTML Templates</div>
+</header>
+
+<main>
+  <section class="series" id="farming">
+    <div class="series-head">
+      <span class="num">01</span>
+      <h2>농부의 하루</h2>
+      <span class="tag">스마트폰으로 직거래 시작하기</span>
+    </div>
+    <p class="series-desc">내가 키운 농산물, 제값 받고 파는 7가지 방법. 타겟: 청년농부·귀농인·소규모 농가.</p>
+    <div class="grid">
+      <a class="card" href="output/farming/card-01.png"><span class="page-badge">01</span><img src="output/farming/card-01.png" alt="농부의 하루 표지" loading="lazy"></a>
+      <a class="card" href="output/farming/card-02.png"><span class="page-badge">02</span><img src="output/farming/card-02.png" alt="왜 직거래인가" loading="lazy"></a>
+      <a class="card" href="output/farming/card-03.png"><span class="page-badge">03</span><img src="output/farming/card-03.png" alt="첫 단골은 가족부터" loading="lazy"></a>
+      <a class="card" href="output/farming/card-04.png"><span class="page-badge">04</span><img src="output/farming/card-04.png" alt="인스타 한 장이 답" loading="lazy"></a>
+      <a class="card" href="output/farming/card-05.png"><span class="page-badge">05</span><img src="output/farming/card-05.png" alt="가격은 정직하게" loading="lazy"></a>
+      <a class="card" href="output/farming/card-06.png"><span class="page-badge">06</span><img src="output/farming/card-06.png" alt="배송은 작게 시작" loading="lazy"></a>
+      <a class="card" href="output/farming/card-07.png"><span class="page-badge">07</span><img src="output/farming/card-07.png" alt="후기가 곧 광고" loading="lazy"></a>
+      <a class="card" href="output/farming/card-08.png"><span class="page-badge">08</span><img src="output/farming/card-08.png" alt="꾸준함이 곧 브랜드" loading="lazy"></a>
+      <a class="card" href="output/farming/card-09.png"><span class="page-badge">09</span><img src="output/farming/card-09.png" alt="오늘 바로 할 일" loading="lazy"></a>
+      <a class="card" href="output/farming/card-10.png"><span class="page-badge">10</span><img src="output/farming/card-10.png" alt="CTA" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="series" id="smallbiz">
+    <div class="series-head">
+      <span class="num">02</span>
+      <h2>사장님 노트</h2>
+      <span class="tag">단골이 늘어나는 SNS 운영법</span>
+    </div>
+    <p class="series-desc">작은 가게가 꼭 알아야 할 7가지 비법. 타겟: 자영업자·카페·식당·동네 상점.</p>
+    <div class="grid">
+      <a class="card" href="output/smallbiz/card-01.png"><span class="page-badge">01</span><img src="output/smallbiz/card-01.png" alt="사장님 노트 표지" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-02.png"><span class="page-badge">02</span><img src="output/smallbiz/card-02.png" alt="왜 SNS인가" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-03.png"><span class="page-badge">03</span><img src="output/smallbiz/card-03.png" alt="프로필이 첫인상" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-04.png"><span class="page-badge">04</span><img src="output/smallbiz/card-04.png" alt="음식보다 사람" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-05.png"><span class="page-badge">05</span><img src="output/smallbiz/card-05.png" alt="리뷰 요청법" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-06.png"><span class="page-badge">06</span><img src="output/smallbiz/card-06.png" alt="스토리는 매일" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-07.png"><span class="page-badge">07</span><img src="output/smallbiz/card-07.png" alt="할인보다 스토리" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-08.png"><span class="page-badge">08</span><img src="output/smallbiz/card-08.png" alt="댓글에 답하기" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-09.png"><span class="page-badge">09</span><img src="output/smallbiz/card-09.png" alt="이번 주 할 일" loading="lazy"></a>
+      <a class="card" href="output/smallbiz/card-10.png"><span class="page-badge">10</span><img src="output/smallbiz/card-10.png" alt="CTA" loading="lazy"></a>
+    </div>
+  </section>
+
+  <section class="series" id="daily">
+    <div class="series-head">
+      <span class="num">03</span>
+      <h2>오늘의 작은 습관</h2>
+      <span class="tag">월 10만 원 더 모으는 법</span>
+    </div>
+    <p class="series-desc">지출은 그대로, 돈은 늘어나는 7가지 작은 습관. 타겟: 직장인·1인 가구·청년.</p>
+    <div class="grid">
+      <a class="card" href="output/daily/card-01.png"><span class="page-badge">01</span><img src="output/daily/card-01.png" alt="오늘의 작은 습관 표지" loading="lazy"></a>
+      <a class="card" href="output/daily/card-02.png"><span class="page-badge">02</span><img src="output/daily/card-02.png" alt="통장 쪼개기" loading="lazy"></a>
+      <a class="card" href="output/daily/card-03.png"><span class="page-badge">03</span><img src="output/daily/card-03.png" alt="구독 청소의 날" loading="lazy"></a>
+      <a class="card" href="output/daily/card-04.png"><span class="page-badge">04</span><img src="output/daily/card-04.png" alt="장보기는 일주일치" loading="lazy"></a>
+      <a class="card" href="output/daily/card-05.png"><span class="page-badge">05</span><img src="output/daily/card-05.png" alt="현금 챌린지" loading="lazy"></a>
+      <a class="card" href="output/daily/card-06.png"><span class="page-badge">06</span><img src="output/daily/card-06.png" alt="잔돈 저금" loading="lazy"></a>
+      <a class="card" href="output/daily/card-07.png"><span class="page-badge">07</span><img src="output/daily/card-07.png" alt="커피값 다시 보기" loading="lazy"></a>
+      <a class="card" href="output/daily/card-08.png"><span class="page-badge">08</span><img src="output/daily/card-08.png" alt="기록의 마법" loading="lazy"></a>
+      <a class="card" href="output/daily/card-09.png"><span class="page-badge">09</span><img src="output/daily/card-09.png" alt="이번 달 시작 미션" loading="lazy"></a>
+      <a class="card" href="output/daily/card-10.png"><span class="page-badge">10</span><img src="output/daily/card-10.png" alt="CTA" loading="lazy"></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>인스타그램 카드뉴스 자동 생성기 · 1080×1350 PNG · Playwright + HTML 템플릿</p>
+  <p style="margin-top:8px;"><a href="https://github.com/kjs369369/instagram-cardnews-life">GitHub Repository →</a></p>
+</footer>
+</body>
+</html>
